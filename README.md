@@ -25,6 +25,3 @@ I am an Electronics and Communications Engineering undergraduate (with a minor i
 ### 🏆 Competitive Programming
 ![Codeforces Rating](https://img.shields.io/badge/Codeforces-1643-1f8bcb?style=flat-square&logo=codeforces)
 ![CodeChef Rating](https://img.shields.io/badge/CodeChef-1655_|_3_Star-blue?style=flat-square&logo=codechef) 
-
-### 📈 GitHub Stats
-![Abhinav's GitHub Stats](https://github-readme-stats.vercel.app/api?username=AbhinavGupta45&show_icons=true&theme=radical)
